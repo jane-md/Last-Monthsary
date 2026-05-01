@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- MUSIC -->
+<!-- MUSIC 1 -->
+<audio id="music1" src="music1.mp3"></audio>
+
+<!-- MUSIC 2 -->
+<audio id="music2" src="music2.mp3"></audio>
+
+<!-- NAV -->
+<header class="glass">
+  <div class="logo">10th</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#memories">Us</a>
+    <a href="#message">Cards</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content show">
+    <h1>10 months with you</h1>
+    <p>I love you, baby</p>
+    <button onclick="revealMemory()">Open</button>
+  </div>
+</section>
+
+<!-- MEMORIES -->
+<section id="memories" class="section">
+  <div class="container">
+    <h2 class="fade"></h2>
+
+  <div class="gallery">
+ <div class="carousel">
+     
+  <div class="item fade">
+    <img src="img1.jpg">
+    <p>Our first meet. Everything still feels so fresh in my mind, parang kahapon lang nangyari. Napaka-special ng first kiss natin sa photobooth and I don't think I'll ever forget that moment.</p>
+      <div class="scroll-hint">← swipe to see more →</div>
+  </div>
+
+  <div class="item fade">
+    <img src="img2.jpg">
+    <p>Our first night together. That's when I realized more na sana, everyday na lang kita kasama. Ayoko na matapos yung gabing yon. Ayokong matulog kase gusto pa kitang makasama nang mas matagal. Ikaw lang gusto kong makasama sa lahat ng routine ko :(( 
+‎</p>
+  </div>
+
+  <div class="item fade">
+    <img src="img3.jpg">
+    <p>Second night together. Sobrang gaan ng lahat at sobrang comfortable. Parang mas madali huminga kapag ikaw yung kasama ko. Sayo ko lang na-feel yung ganong klaseng peace. Sakin lang dapat bagay height mo eh HAHAHAHA. Ngayon pa lang, nagseselos na ko agad sa next mong relationship hehe jk hmp.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img4.jpg">
+    <p>‎I always get a little shy kapag tinitingnan mo 'ko nang ganyan. I don't even know where to look or how to react. Parang nauubusan ako ng words kapag ganyan ka tumingin. Kinikilig ako palagi HAHAHAHA. Ikaw ba naman tingnan ng isang Clarisse Hannah Louie Lauzon, sinong hindi kikiligin.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img5.jpg">
+    <p>It's hard not to smile like this when I'm with you. Ayoko na ngang bumalik sa office nila papa that time HAHAHAHA. We were just sitting next to each other, but it already meant so much to me.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img6.jpg">
+    <p>Looks like we had a "baby picture" sa museum. Ang cutie mo palagi eh noh.
+‎Parang kahit anong gawin mo, cute ka pa rin. Sana bata pa lang tayo, nameet na kita. Para mas marami tayong memories at mas nakasama ko ikaw nang matagal po. Sa lahat ng nakita ko sa museum na yon, ikaw yung pinaka maganda at pinaka worth it na nandon.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img7.jpg">
+    <p>Valenzuela girl HAHAHAHA. Every time na magme-meet tayo, gustong gusto kitang ihatid hanggang sa inyo HAHAHAHA.
+‎I don't care kung nakakapagod, gusto kong pahabain lagi yung time natin together.
+‎</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img8.jpg">
+    <p>Museum date. Wala man lang kiss jk HAHAHAHA, but I still remember how happy I felt just walking around with you. Ayan yung natagusan ako, and you handled the situation really well huhu. I'm thankful na hindi ka nainis or nagalit that time. Sobrang grateful ako kasi kahit ganon, ang calm mo pa rin. Na-comfort mo pa ako instead na magalit ka.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img9.jpg">
+    <p>Ganyan ako tumingin sayo most of the time. You're really pretty, and it's hard not to just quietly admire you. Tahimik lang ako madalas, pero grabe yung admiration ko sayo. Maganda ka palagi, may ayos man or wala po. Hindi ka dapat nai-insicure eh, sila dapat ang ma-insicure sayo po hehe. Sana hindi ka rin hayaan ma-insicure ng kasunod mong relationship ah hmp.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img10.jpg">
+    <p>Luxelite Hotel loyal customers HAHAHAHA. Parang kulang lagi yung oras kapag kasama kita, and until now, hinahanap ko pa rin yung feeling na yon.
+‎Yung comfort na parang safe ako sayo, yun yung pinaka-miss ko. Miss ko na mag sleep na magkayakap tayo, feeling ko safe na safe ako kapag nakayakap ako sayo :((</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img11.jpg">
+    <p>My first and last birthday with you. I'll always be thankful you made it feel so special, like I mattered so much that day.
+‎Sobrang special nun para sakin, ramdam na ramdam ko na importante ako sayo po :(( Babawi po ako sa birthday mo hehe pero I know pa rin po kung hanggang saan lang ako, don't worry ikaw.</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img12.jpg">
+    <p>Another night at Luxelite, our last one. I didn't know it was the last, so now I have so many "sana". Sana hinigpitan ko pa yung yakap ko sayo non, sana dinagdagan ko pa yung oras na magkasama tayo. Parang mhie at dhie ang tawagan natin dyan HAHAHAHAHA. Palagi kong pinapanood yung mga video natin that night. I miss you so much, baby :((</p>
+  </div>
+  
+  <div class="item fade">
+    <img src="img13.jpg">
+    <p>Our last hug under the sunset, that's where you ended everything. Hindi ko alam noon na doon na pala yung huling yakap natin. Don ko pinaka narealize kung gaano katotoo yung naramdaman ko, kung gaano kita kamahal. To be honest, after non, nakikita ko pa rin yung future ko na kasama ka.</p>
+  </div>
+
+  </div>
+</div>
+</section>
+
+<!-- MESSAGE -->
+<section id="message" class="section">
+  <div class="chat-wrapper">
+
+    <div class="chat-slide active">
+      <div class="bubble typing" data-text="Hi, baby. Happy 10th monthsary in advance po. Alam ko po na ito na yung last monthsary natin at malamang ito na rin po yung last gift or effort na mabibigay ko sayo. Ang bigat po na gawin 'to kase alam kong huli na eh. Gusto ko lang po na kahit papano, mapafeel ko sayo na pinapahalagahan ko lahat ng pinagsamahan natin kahit ganito na yung ending natin po."></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="Gusto ko rin ikaw i-congratulate kasi nalampasan mo po yung hell week mo. Natapos mo lahat ng exams mo. Alam ko po kung gaano kabigat yung mga pinagdadaanan mo or natin lately po, kaya sobrang proud po ako sayo. Hindi po biro na mahandle yon at kinaya mo po. Nakakaproud ikaw sa lahat ng ginagawa mo po, sa work man or sa study. Wag ikaw matakot na magkamali po minsan baby ah, wala naman po masamang mag failed minsan eh, I know rin naman na ginagawa mo po yung best mo palagi, at yun po ang importante sa lahat."></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎I love your version before nung una kitang makilala po, but I love you more now, baby. Nakikita ko po kung gaano ka ka-strong everyday, kung gaano ka ka-patient sa lahat po, at kung gaano mo binibigay yung best mo sa lahat ng bagay kahit minsan mahirap."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Baby, totoo naman po. Sinayang po kita nang hindi ko sinasadya at sobrang nagsisisi po ako. Wala po akong ibang masabi kundi sorry talaga sa lahat ng pagkukulang ko po. Hindi naman po talaga ganito yung naging simula natin. Pero aminado po ako, na ako yung naging dahilan kung bakit nagbago yun lahat."></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Alam ko po paulit ulit na natin 'tong napag-usapan lahat, kaya humihingi po talaga ako ng pasensya. Alam ko rin po na pagod ka na magpaliwanag kung ano ba dapat, kung ano ba yung kulang po, kung ano yung mali. I'm sorry po sa lahat ng pagkukulang ko. Tinatry ko po palagi bumawi kahit hindi perfect, pero I know rin na kulang pa rin po yon. And I'm sorry for that."></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Pero minsan po tinatanong ko na rin sarili ko kung hindi ba ako worth it. Kung mali ba ako magmahal po, kung kulang ba ako, o sobra ba ako. Pero nawawala po lahat ng yun kasi alam ko sa sarili ko na ako yung may kasalanan kung bakit tayo umabot sa ganito."></div>
+    </div>
+
+<div class="chat-slide">
+      <div class="bubble typing" data-text="‎Nawala po sa isip ko na minsan, na hindi lang pala pera yung basehan ng effort. Naging focus ako masyado sa pag-iipon para mapuntahan ka agad kasi gusto ko rin po talaga makita ka. Gustong gusto ko pong makasama ka. Pero hindi ako naging steady sa mga plano ko. I'm sorry kase sa halip na maging safe place mo, ako pa yung naging reason para maguluhan at masaktan ka. At hindi mo deserve yon po :(("></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Naging komportable po ako na iisipin ko na lang na babawi ako kapag nagkita na tayo. Hindi ko po namalayan na habang ginagawa ko yun, may part pala ng relationship natin na napapabayaan ko na. Parang unti-unti po akong nawala sa balance. Naiintindihan ko po lahat ng nararamdaman mo. Pasensya na po kasi kahit anong gawin ko, bumabalik at bumabalik pa rin tayo sa ganitong sitwasyon po. I'm sorry kung napagod kita nang sobra po, baby."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Baby, hindi po totoo na may ka-late night talks ako or may dating app ako po ah hmp. Hindi lang po ako mapakali minsan kase namimiss kita kaya di ako makasleep agad. Alam kong sasabihin mo na choice ko naman 'to po, pero pinipili ko pa rin na wag gawin po. Kita mo man or hindi, alam mo man or hindi, hindi ako naghahanap or maghahanap ng iba. Sayo at sayo ko lang gusto po, wala ng makakapagpabago dyan. Trust me po, hindi mawawala yung feelings ko sayo. Totoo po yung pangako ko sayo na mamahalin kita palagi. Minamahal pa rin kita kahit may pagkukulang ako, kahit may mali ako. Sa lahat ng pagkakataon po, mahal kita. At hindi po yun basta-basta mauubos o matatapos."></div>
+    </div>
+
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Hindi ko po alam pero thankful ako na pinili mo yung sarili mo ngayon po. Kasi alam ko po, kung hindi mo yan ginawa, magpupumilit pa rin akong hindi ka bitawan kahit mali na. Pero ayoko po maging selfish, baby. Hindi ko po alam kung paano mahalin yung sarili ko ulit habang ganito po yung nangyayari satin. Parang ang hirap unahin yung sarili ko po knowing na hindi ko maayos yung satin. "></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Pero gaya po ng sinabi mo, para sa atin din naman 'to po, na mahalin at ayusin muna yung sarili natin, gagawin ko rin po yun. Naiintindihan ko rin po ikaw sa part na yon. Wala pong mali sa nararamdaman mo. Ang goal po natin  ngayon is maging better tayo individually para hindi na natin masaktan yung isa't isa sa future."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Ayoko rin po na nalulungkot ka mag-isa, baby. Ayoko po na hindi ko alam kung okay ka ba o hindi. Kaya nagpapasalamat po ako na kahit papaano, binigyan mo pa rin ako ng chance makausap ka kahit hiwalay na tayo po. Salamat din po kasi kahit ganito, may care ka pa rin somehow."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Ilang linggo na tayong ganto, baby :(( at namimiss na kita po nang sobra. Hindi ko na po matandaan yung last time na parehas tayong okay, kalmado, at walang bigat. Yung dating tayo na ang lambing pa natin sa isa't isa po, yung binibaby mo pa ako, yung lahat nirereplyan mo, yung napapansin mo lahat sakin po. Lahat ng nangyari satin po, totoo po yun. Wala kahit isang araw na hindi ako naging masaya sa halos isang taon natin na magkasama po."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Pasensya na po ulit sa lahat. Salamat po sa lahat lahat, masaya man po minsan or may tampuhan, thankful po ako sa lahat ng yon. Salamat po sa lahat ng pagmamahal mo po, sa oras, sa lahat ng effort mo, sa lahat ng paraan na ginawa mo para makasama ako, at sa pagiging bahagi ng buhay ko po."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Ingat po ikaw palagi sa sarili mo. Alam mo na po mga binibilin ko lagi eh hehe wag kakalimutan magpahinga po at wag pilitin ang sarili kung hindi po kaya. Sana po mahanap mo yung peace na deserve mo, kahit wala na po tayo.
+‎"></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Alam mo po ba, kahit sabihin kong pumapayag na ko na tapusin 'to po. Gustong gusto ko pa rin po ikaw piliin. Ayoko pa rin po sumuko sayo. Ang hirap hirap po, baby. Ang hirap mong hindi mahalin po. "></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Kung sakaling dumating yung araw na maging okay ka na ulit po, sana po maging mas magaan na lahat para sayo."></div>
+    </div>
+    
+    <div class="chat-slide">
+      <div class="bubble typing" data-text="‎Mahal po kita, baby. Mahal na mahal na mahal kita."></div>
+    </div>
+    
+    <!-- controls -->
+    <div class="controls">
+      <button id="prev">‹</button>
+      <button id="next">›</button>
+    </div>
+
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+
+<div id="overlay" class="overlay-screen"></div>
+</body>
+        </html>
